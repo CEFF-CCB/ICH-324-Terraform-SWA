@@ -1,0 +1,1 @@
+az login --tenant 0bd66e42-d830-4cdc-b580-f835a405d038
